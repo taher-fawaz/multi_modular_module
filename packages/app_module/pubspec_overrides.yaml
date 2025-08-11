@@ -1,0 +1,8 @@
+# melos_managed_dependency_overrides: core,feature_counter,feature_user_list
+dependency_overrides:
+  core:
+    path: ..\\core
+  feature_counter:
+    path: ..\\feature_counter
+  feature_user_list:
+    path: ..\\feature_user_list
